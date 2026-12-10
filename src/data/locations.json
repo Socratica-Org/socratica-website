@@ -423,6 +423,15 @@
       "joinLink": "https://luma.com/calendar/cal-1K3J16UOWwSVh3h",
       "lumaLink": "https://luma.com/embed/calendar/cal-1K3J16UOWwSVh3h/events",
       "instagramLink": "https://instagram.com/thehangyqr/?hl=en"
+    },
+    {
+      "id": "taipei-Weee",
+      "name": "Weee",
+      "date": "November 2026",
+      "location": "Taipei, Taiwan",
+      "coordinates": [25.01645267320314, 121.53456088480203],
+      "joinLink": "https://wa.me/886986857503?s=p",
+      "websiteLink": "https://lebullient.github.io/Weee/"
     }
   ]
 }

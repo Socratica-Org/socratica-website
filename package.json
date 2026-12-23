@@ -12,11 +12,11 @@
     "astro": "astro",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "astro check",
-    "generate-types": "wrangler types"
+    "check": "cf workers types && astro check",
+    "generate-types": "cf workers types"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.11",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/react": "^7.1.11",
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/geist-mono": "^5.3.1",
@@ -30,13 +30,14 @@
     "react-dom": "^19.3.1",
     "react-map-gl": "^8.1.3",
     "tailwind-merge": "^3.7.3",
-    "tailwindcss": "^4.3.5",
-    "wrangler": "^4.177.0"
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@cloudflare/vite-plugin": "^2.2.3",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
     "@tailwindcss/vite": "^4.3.5",
+    "cf": "^1.4.0",
     "lefthook": "^2.3.3",
     "postcss-preset-env": "^11.6.3",
     "prettier": "^3.10.3",

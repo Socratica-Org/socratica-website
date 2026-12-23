@@ -23,7 +23,10 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 
-# cloudflare
+# cf build output, generated types and local state
+.cloudflare/
+
+# local state from before cf replaced Wrangler
 .wrangler/
 
 # claude

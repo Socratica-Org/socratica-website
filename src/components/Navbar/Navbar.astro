@@ -84,38 +84,33 @@ const navLinks = [
       <img src={SocraticaWhite.src} alt="Socratica" />
     </a>
   </div>
-  <div
-    class="absolute top-40 left-5 md:left-10 flex flex-col space-y-4 items-start z-40"
-  >
-    {
-      navLinks.map((link) => {
-        const isActive =
-          !link.isExternal &&
-          (link.href === "/"
-            ? currentPath === "/"
-            : currentPath.startsWith(link.href));
-        return (
-          <a
-            href={link.href}
-            target={link.isExternal ? "_blank" : undefined}
-            class:list={[
-              "nav-link z-40 bg-black text-primary py-2 px-2.5 text-xs md:text-sm rounded-full border border-primary hover:bg-primary hover:text-black font-mono inline-flex items-center space-x-2 transition-colors duration-500 ease-in-out",
-              {
-                "opacity-50 cursor-not-allowed !bg-primary !text-black":
-                  isActive,
-              },
-            ]}
-            data-active={isActive ? "true" : "false"}
-          >
-            <span
-              class="nav-icon w-4 h-4 md:w-6 md:h-6 [&>svg]:w-full [&>svg]:h-full"
-              set:html={link.icon}
-            />
-            <span class:list={[{ "text-black": isActive }]}>{link.label}</span>
-          </a>
-        );
-      })
-    }
+  <div class="absolute top-40 left-5 md:left-10 flex flex-col space-y-4 items-start z-40">
+    {navLinks.map((link) => {
+      const isActive =
+        !link.isExternal &&
+        (link.href === "/"
+          ? currentPath === "/"
+          : currentPath.startsWith(link.href));
+      return (
+        <a
+          href={link.href}
+          target={link.isExternal ? "_blank" : undefined}
+          class:list={[
+            "nav-link z-40 bg-black text-primary py-2 px-2.5 text-xs md:text-sm rounded-full border border-primary hover:bg-primary hover:text-black font-mono inline-flex items-center space-x-2 transition-colors duration-500 ease-in-out",
+            {
+              "opacity-50 cursor-not-allowed !bg-primary !text-black": isActive,
+            },
+          ]}
+          data-active={isActive ? "true" : "false"}
+        >
+          <span
+            class="nav-icon w-4 h-4 md:w-6 md:h-6 [&>svg]:w-full [&>svg]:h-full"
+            set:html={link.icon}
+          />
+          <span class:list={[{ "text-black": isActive }]}>{link.label}</span>
+        </a>
+      );
+    })}
   </div>
 </div>
 

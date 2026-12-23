@@ -48,63 +48,61 @@ function getPlaceholder(index: number): ImageMetadata {
   class="relative"
   style={`width: ${bounds.width}px; height: ${bounds.height}px;`}
 >
-  {
-    nodes.map((node) => {
-      const image = node.person ? getImageForPerson(node.person) : null;
-      const placeholder = getPlaceholder(node.placeholderIndex);
+  {nodes.map((node) => {
+    const image = node.person ? getImageForPerson(node.person) : null;
+    const placeholder = getPlaceholder(node.placeholderIndex);
 
-      return (
-        <div
-          class:list={[
-            "node absolute rounded-full overflow-hidden border-2",
-            node.isPlaceholder
-              ? "border-[#e0e0e0] bg-[#f5f5f5]"
-              : "border-[#FBF8EF] cursor-pointer",
-          ]}
-          style={`width: ${nodeSize}px; height: ${nodeSize}px; left: ${node.x - nodeSize / 2}px; top: ${node.y - nodeSize / 2}px; transition: scale 0.2s ease;`}
-          data-person-id={node.person?.id}
-          role={node.person ? "button" : "presentation"}
-          aria-label={
-            node.person ? `View profile for ${node.person.name}` : undefined
-          }
-          tabindex={node.person ? 0 : -1}
-        >
-          {node.person && image ? (
-            <Picture
-              src={image}
-              alt={node.person.name}
-              class="w-full h-full object-cover"
-              widths={[32, 64]}
-            />
-          ) : node.person ? (
-            <div class="w-full h-full bg-[#404040] flex items-center justify-center">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="w-4 h-4 text-[#CCCCCC]"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="1.5"
-                  d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
-                />
-              </svg>
-            </div>
-          ) : (
-            <Picture
-              src={placeholder}
-              alt=""
-              class="w-full h-full object-cover"
-              widths={[32]}
-            />
-          )}
-        </div>
-      );
-    })
-  }
+    return (
+      <div
+        class:list={[
+          "node absolute rounded-full overflow-hidden border-2",
+          node.isPlaceholder
+            ? "border-[#e0e0e0] bg-[#f5f5f5]"
+            : "border-[#FBF8EF] cursor-pointer",
+        ]}
+        style={`width: ${nodeSize}px; height: ${nodeSize}px; left: ${node.x - nodeSize / 2}px; top: ${node.y - nodeSize / 2}px; transition: scale 0.2s ease;`}
+        data-person-id={node.person?.id}
+        role={node.person ? "button" : "presentation"}
+        aria-label={
+          node.person ? `View profile for ${node.person.name}` : undefined
+        }
+        tabindex={node.person ? 0 : -1}
+      >
+        {node.person && image ? (
+          <Picture
+            src={image}
+            alt={node.person.name}
+            class="w-full h-full object-cover"
+            widths={[32, 64]}
+          />
+        ) : node.person ? (
+          <div class="w-full h-full bg-[#404040] flex items-center justify-center">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-4 h-4 text-[#CCCCCC]"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+              />
+            </svg>
+          </div>
+        ) : (
+          <Picture
+            src={placeholder}
+            alt=""
+            class="w-full h-full object-cover"
+            widths={[32]}
+          />
+        )}
+      </div>
+    );
+  })}
 </div>
 
 <style is:global>

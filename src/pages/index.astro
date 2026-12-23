@@ -36,18 +36,17 @@ export const prerender = true;
       <div class="container mx-auto max-w-screen-xl px-6 md:px-8">
         <DoodleSwitcher client:load>
           <div class="w-4/6 md:w-1/2">
-            <p
-              class="text-md sm:text-xl lg:text-3xl font-tiempos-headline font-light text-[#41403F]"
-            >
-              We host weekly <span
+            <p class="text-md sm:text-xl lg:text-3xl font-tiempos-headline font-light text-[#41403F]">
+              We host weekly{" "}
+              <span
                 class="border-dashed border-b-2"
                 style="border-color: #41403F; border-width: 0 0 2px; border-image: repeating-linear-gradient(to right, #41403F, #41403F 5px, transparent 5px, transparent 10px) 1/1 0 round"
-                >co-working sessions</span
               >
-              for you to work on your <span class="italic"
-                >passion projects</span
-              >
-              with likeminded people.
+                co-working sessions
+              </span>{" "}
+              for you to work on your{" "}
+              <span class="italic">passion projects</span> with likeminded
+              people.
             </p>
             <div class="mt-4">
               <a
@@ -55,17 +54,15 @@ export const prerender = true;
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button
-                  class="bg-black px-4 py-2 md:px-6 md:py-3 mb-1 rounded-full border border-gray-300 text-[12px] text-xs lg:text-sm text-white font-mono hover:bg-[#706F6B] transition-colors duration-500 ease-in-out"
-                >
+                <button class="bg-black px-4 py-2 md:px-6 md:py-3 mb-1 rounded-full border border-gray-300 text-[12px] text-xs lg:text-sm text-white font-mono hover:bg-[#706F6B] transition-colors duration-500 ease-in-out">
                   <img
                     src={ArrowDownRight.src}
                     alt=""
                     class="w-3 h-3 md:w-6 md:h-6 inline-block"
-                  />
+                  />{" "}
                   ATTEND A SESSION
                 </button>
-              </a>
+              </a>{" "}
               <button
                 id="dive-deeper-btn"
                 class="bg-primary px-4 py-2 md:px-6 md:py-3 rounded-full text-[12px] text-xs lg:text-sm font-mono border border-gray-300 hover:bg-cool-grey transition-colors duration-500 ease-in-out"
@@ -74,7 +71,7 @@ export const prerender = true;
                   src={Spiral.src}
                   alt=""
                   class="w-3 h-3 md:w-6 md:h-6 inline-block"
-                />
+                />{" "}
                 DIVE DEEPER
               </button>
             </div>
@@ -106,7 +103,7 @@ export const prerender = true;
             src={HandWaving.src}
             alt=""
             class="w-4 h-4 md:w-6 md:h-6 inline-block"
-          />
+          />{" "}
           WHAT WE ARE
         </span>
       </div>
@@ -137,11 +134,13 @@ export const prerender = true;
         </div>
         <div class="flex items-center whitespace-nowrap sm:whitespace-normal">
           <div class="inline-block">
-            and <span
+            and{" "}
+            <span
               class="border-dashed border-b-2"
               style="border-color: #CDC19F; border-width: 0 0 2px; border-image: repeating-linear-gradient(to right, #CDC19F, #CDC19F 5px, transparent 5px, transparent 10px) 1/1 0 round"
-              >everything</span
             >
+              everything
+            </span>
           </div>
           <img
             src={YellowCircle.src}
@@ -149,42 +148,43 @@ export const prerender = true;
             class="w-10 md:w-16 pr-2 pl-2 md:pr-4 md:pl-4"
           />
           <div class="inline-block font-tiempos-headline">
-            <span
-              style="background: linear-gradient(to right, #899248, #000000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
-              ><span class="italic">in</span>-between.</span
-            >
+            <span style="background: linear-gradient(to right, #899248, #000000); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+              <span class="italic">in</span>-between.
+            </span>
           </div>
         </div>
       </div>
 
-      <div
-        class="flex items-center justify-center text-zinc-800 pt-5 md:pt-8 pb-40 px-12"
-      >
+      <div class="flex items-center justify-center text-zinc-800 pt-5 md:pt-8 pb-40 px-12">
         <div class="text-center text-[12px] md:text-sm">
-          <span class="block md:hidden"
-            >Socratica is a live, IRL co-working session hosted every Sunday in
-            Waterloo bringing together people who want to <span class="italic"
-              >make</span
-            >
-            stuff, and
+          <span class="block md:hidden">
+            Socratica is a live, IRL co-working session hosted every Sunday in
+            Waterloo bringing together people who want to{" "}
+            <span class="italic">make</span> stuff, and{" "}
             <a
               href="https://luma.com/socratica"
               target="_blank"
               class="border-b-2"
-              style="border-color: #706F6B; color: #706F6B;">you're invited</a
-            >.</span
-          >
+              style="border-color: #706F6B; color: #706F6B;"
+            >
+              you're invited
+            </a>
+            .
+          </span>
           <div class="hidden md:block">
             Socratica is a live, IRL co-working session hosted every Sunday in
             Waterloo bringing together people who want to
           </div>
           <div class="hidden md:block mx-auto">
-            <span class="italic">make</span> stuff, and
+            <span class="italic">make</span> stuff, and{" "}
             <a
               href="https://map.socratica.info"
               class="border-b-2"
-              style="border-color: #706F6B; color: #706F6B;">you're invited</a
-            >.
+              style="border-color: #706F6B; color: #706F6B;"
+            >
+              you're invited
+            </a>
+            .
           </div>
         </div>
       </div>
@@ -202,17 +202,16 @@ export const prerender = true;
             src={Alien.src}
             alt=""
             class="w-4 h-4 md:w-6 md:h-6 inline-block"
-          />
+          />{" "}
           WHO CAN COME
         </span>
       </div>
 
       <div class="pt-6 pl-8 md:pl-20 lg:pl-44 w-11/12 md:w-full">
-        <div
-          class="text-[20px] text-xl xs:text-3xl sm:text-3xl md:text-4xl font-tiempos-headline font-light"
-        >
-          Whether you're just starting out or far along,
-          <br class="hidden md:block" />this is a place for <i>you</i> to make things.
+        <div class="text-[20px] text-xl xs:text-3xl sm:text-3xl md:text-4xl font-tiempos-headline font-light">
+          Whether you're just starting out or far along,{" "}
+          <br class="hidden md:block" />
+          this is a place for <i>you</i> to make things.
         </div>
         <div class="pt-2 md:pt-6 text-[11px] sm:text-[14px] sm:text-md">
           We know it can be intimidating to start (we've been there),
@@ -248,7 +247,7 @@ export const prerender = true;
               src={Scroll.src}
               alt=""
               class="w-4 h-4 md:w-6 md:h-6 inline-block"
-            />
+            />{" "}
             HOW IT WORKS
           </span>
         </div>
@@ -260,19 +259,18 @@ export const prerender = true;
           >
             Introductions,
             <br />
-            <span class="md:hidden"
-              >two 50-min work blocks, ending with casual open <span
-                class="italic">demos</span
-              ></span
-            >
-            <span class="hidden md:inline">two 50-min work blocks,</span>
-            <span class="hidden md:inline"
-              >ending with casual open <span class="italic">demos</span></span
-            >
+            <span class="md:hidden">
+              two 50-min work blocks, ending with casual open{" "}
+              <span class="italic">demos</span>
+            </span>{" "}
+            <span class="hidden md:inline">two 50-min work blocks,</span>{" "}
+            <span class="hidden md:inline">
+              ending with casual open <span class="italic">demos</span>
+            </span>
             <br />
-            <span class="italic" style="color: #CFCCC4"
-              >+ snacks along the way.</span
-            >
+            <span class="italic" style="color: #CFCCC4">
+              + snacks along the way.
+            </span>
           </div>
           <div class="pt-5 text-[11px] md:text-[14px] text-zinc-800">
             The real magic is in the demos - whether you've got 3 bullet points
@@ -307,7 +305,7 @@ export const prerender = true;
               src={Smiley.src}
               alt=""
               class="w-4 h-4 md:w-6 md:h-6 inline-block"
-            />
+            />{" "}
             WHY WE DO WHAT WE DO
           </span>
         </div>
@@ -316,10 +314,10 @@ export const prerender = true;
             class="text-xl xs:text-3xl sm:text-3xl md:text-4xl text-zinc-800 font-light font-tiempos-headline pt-4"
             style="font-weight: 300;"
           >
-            We like helping great people <br class="sm:hidden" /> do great things.
+            We like helping great people <br class="sm:hidden" /> do great
+            things.
             <div>
-              Got an extra minute?
-              <br class="sm:hidden md:hidden" />
+              Got an extra minute? <br class="sm:hidden md:hidden" />
               <a
                 href="/about"
                 class="border-b-2"
@@ -332,15 +330,15 @@ export const prerender = true;
           <div class="pt-2 md:pt-6 text-[11px] sm:text-[14px] sm:text-md">
             We're united by the love of making things, and we want to help you
             make your thing.
-            <br /> Not in Waterloo? There's a good chance
+            <br /> Not in Waterloo? There's a good chance{" "}
             <a
               href="https://map.socratica.info"
               class="border-b-2"
               style="border-color: #706F6B; color: #706F6B; text-decoration: none;"
             >
               a node exists near you.
-            </a>
-            If not,
+            </a>{" "}
+            If not,{" "}
             <a
               href="/get-involved"
               class="border-b-2"

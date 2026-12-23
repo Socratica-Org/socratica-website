@@ -180,9 +180,7 @@ AND, FINALLY, we got merch.`,
             class="pt-20 w-full"
             widths={[640, 1024, 1440]}
           />
-          <h2
-            class="text-2xl pt-8 sm:text-3xl md:text-5xl lg:text-6xl font-tiempos-headline"
-          >
+          <h2 class="text-2xl pt-8 sm:text-3xl md:text-5xl lg:text-6xl font-tiempos-headline">
             For the love of <i>making</i>.
           </h2>
 
@@ -190,24 +188,18 @@ AND, FINALLY, we got merch.`,
             class="mt-4 md:mt-8"
             style="font-family: 'Untitled Sans', sans-serif;"
           >
-            <p
-              class="text-[11px] md:text-[17px] lg:text-lg leading-relaxed mb-4"
-            >
+            <p class="text-[11px] md:text-[17px] lg:text-lg leading-relaxed mb-4">
               Great creative work is historically done together, across
               backgrounds and disciplines, in small, high trust groups. This is
               the foundation of boundary pushing work - in engineering, science,
               art, and more.
             </p>
-            <p
-              class="text-[11px] md:text-[17px] lg:text-lg leading-relaxed mb-4"
-            >
+            <p class="text-[11px] md:text-[17px] lg:text-lg leading-relaxed mb-4">
               On top of that... there are increasingly few, low stakes ways for
               people to make interest, values aligned friends IRL. This is made
               worse by an endless stream of catered consumption.
             </p>
-            <p
-              class="text-[11px] md:text-[17px] lg:text-lg leading-relaxed mb-4 font-bold"
-            >
+            <p class="text-[11px] md:text-[17px] lg:text-lg leading-relaxed mb-4 font-bold">
               It becomes pretty clear that we should do two things: gather and
               create. Socratica aims to help people do both.
             </p>
@@ -219,75 +211,69 @@ AND, FINALLY, we got merch.`,
             </a>
           </div>
 
-          <h2
-            class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-tiempos-headline pt-28"
-          >
+          <h2 class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-tiempos-headline pt-28">
             Our Story
           </h2>
 
           <div class="w-full mt-8 lg:max-w-7xl">
             <div class="flex flex-wrap gap-2 mb-8">
-              {
-                timelineData.map((item) => (
-                  <button
-                    class="pill-btn px-4 py-2 rounded-full text-sm border border-black bg-transparent cursor-pointer transition-all duration-200 hover:bg-black/5"
-                    data-term-id={item.id}
-                    style="font-family: 'Untitled Sans', sans-serif;"
-                  >
-                    {item.term}
-                  </button>
-                ))
-              }
+              {timelineData.map((item) => (
+                <button
+                  class="pill-btn px-4 py-2 rounded-full text-sm border border-black bg-transparent cursor-pointer transition-all duration-200 hover:bg-black/5"
+                  data-term-id={item.id}
+                  style="font-family: 'Untitled Sans', sans-serif;"
+                >
+                  {item.term}
+                </button>
+              ))}
             </div>
 
-            {
-              timelineData.map((item) => (
+            {timelineData.map((item) => (
+              <div
+                class="content-section mt-4 border-t border-black/10 hidden"
+                data-content-id={item.id}
+              >
                 <div
-                  class="content-section mt-4 border-t border-black/10 hidden"
-                  data-content-id={item.id}
+                  class="prose max-w-none"
+                  style="font-family: 'Untitled Sans', sans-serif;"
                 >
-                  <div
-                    class="prose max-w-none"
-                    style="font-family: 'Untitled Sans', sans-serif;"
-                  >
-                    {item.images.length > 0 && (
-                      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8 pt-4">
-                        {item.images.map((image, index) => (
-                          <div class="relative aspect-video rounded-lg overflow-hidden bg-gray-100">
-                            <Picture
-                              src={image}
-                              alt={`Session ${index + 1}`}
-                              class="absolute inset-0 w-full h-full object-cover"
-                              widths={[300, 500, 800, 1200]}
-                            />
-                          </div>
-                        ))}
-                      </div>
-                    )}
+                  {item.images.length > 0 && (
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8 pt-4">
+                      {item.images.map((image, index) => (
+                        <div class="relative aspect-video rounded-lg overflow-hidden bg-gray-100">
+                          <Picture
+                            src={image}
+                            alt={`Session ${index + 1}`}
+                            class="absolute inset-0 w-full h-full object-cover"
+                            widths={[300, 500, 800, 1200]}
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  )}
 
-                    <p class="text-gray-500 text-[11px] md:text-[14px] mt-6 mb-2">
-                      <span class="font-semibold">Hosts: </span>
-                      {item.leaders}
-                    </p>
+                  <p class="text-gray-500 text-[11px] md:text-[14px] mt-6 mb-2">
+                    <span class="font-semibold">Hosts: </span>
+                    {item.leaders}
+                  </p>
 
-                    {"eiu" in item && item.eiu && (
-                      <a
-                        href={item.eiu}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="inline-block text-[11px] md:text-[14px] text-gray-500 underline underline-offset-2 mb-4 hover:text-black transition-colors"
-                      >
-                        Emotional Investor Update
-                      </a>
-                    )}
+                  {"eiu" in item && item.eiu && (
+                    <a
+                      href={item.eiu}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-block text-[11px] md:text-[14px] text-gray-500 underline underline-offset-2 mb-4 hover:text-black transition-colors"
+                    >
+                      Emotional Investor Update
+                    </a>
+                  )}
 
-                    <p class="whitespace-pre-line text-gray-700 text-[11px] md:text-[17px] lg:text-lg leading-relaxed mt-4">
-                      {item.content}
-                    </p>
-                  </div>
+                  <p class="whitespace-pre-line text-gray-700 text-[11px] md:text-[17px] lg:text-lg leading-relaxed mt-4">
+                    {item.content}
+                  </p>
                 </div>
-              ))
-            }
+              </div>
+            ))}
 
             <script>
               const buttons =

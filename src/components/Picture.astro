@@ -73,15 +73,11 @@ const { class: fallbackImageClassName, ...fallbackImageAttributes } =
 ---
 
 <picture>
-  {
-    images.map((formatImages) => {
-      const srcSet = formatImages.image.srcSet.attribute;
+  {images.map((formatImages) => {
+    const srcSet = formatImages.image.srcSet.attribute;
 
-      return (
-        <source srcset={srcSet} type={formatImages.image.attributes.type} />
-      );
-    })
-  }
+    return <source srcset={srcSet} type={formatImages.image.attributes.type} />;
+  })}
   <img
     class:list={[attrClassName, fallbackImageClassName]}
     src={fallbackImage.src}
